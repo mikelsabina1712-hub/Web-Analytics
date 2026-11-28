@@ -27,6 +27,7 @@ data/          never committed; in Colab the data lives on Google Drive
 | 06 | Time-shuffle and rewiring nulls; what the snapshot communities are | ~5 min | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mikelsabina1712-hub/web-analytics/blob/main/notebooks/06_nulls.ipynb) |
 | 07 | BH, fixed density, EW market, Spearman, top 100, reclassified, γ, raw, universe | 20–30 min | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mikelsabina1712-hub/web-analytics/blob/main/notebooks/07_robustness.ipynb) |
 | 08 | Final figures, tables and the Looker Studio CSV | ~1 min | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mikelsabina1712-hub/web-analytics/blob/main/notebooks/08_report_figures.ipynb) |
+| 09 | One row per stock and snapshot year (community, sector match, centrality) for the interactive dashboard | < 1 min | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mikelsabina1712-hub/web-analytics/blob/main/notebooks/09_dashboard_export.ipynb) |
 
 Long steps (Louvain in 05, robustness in 07) save each window to Drive as soon as it finishes: if Colab disconnects, *Run all* again and it continues.
 
